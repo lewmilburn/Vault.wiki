@@ -12,5 +12,5 @@ Settings can be found in the settings.php file.
 |`DB_NAME`|Database name (if `STORAGE_TYPE` set to `DATABASE`)|String|
 |`DB_USER`|Database username (if `STORAGE_TYPE` set to `DATABASE`)|String|
 |`DB_PASS`|Database password (if `STORAGE_TYPE` set to `DATABASE`)|String|
-|`DB_PORT`|Database port (if `STORAGE_TYPE` set to `DATABASE`)|String|
+|`DB_PORT`|Database port (if `STORAGE_TYPE` set to `DATABASE`)|Integer|
 |`DB_PREFIX`|Database prefix (if `STORAGE_TYPE` set to `DATABASE`)|String|
