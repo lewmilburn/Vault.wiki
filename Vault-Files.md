@@ -20,3 +20,19 @@ Example: `{"config": true}`
 The .cache file contains an offline version of the encrypted vault with a checksum to compare when synchronised with the server. Cache files are partially encrypted and are saved in JSON format.
 
 Example: `{"data":"YOUR-ENCRYPTED-DATA","checksum":"DATA-CHECKSUM"}`
+
+## settings.json
+Contains the settings that Vault will use.
+
+Example: `{
+    "VAULT": {
+        "SYNC_SERVER_URL": "https://localhost",
+        "ALLOW_OFFLINE_MODE": true,
+        "FORCE_OFFLINE_MODE": false
+    },
+    "APP": {
+        "WINDOW_WIDTH": "800",
+        "WINDOW_HEIGHT": "600",
+        "CACHE_ENCRYPTION_METHOD": "AES-256-GCM"
+    }
+}`
