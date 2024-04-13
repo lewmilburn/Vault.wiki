@@ -1,0 +1,1 @@
+Something not right? Found a bug? [Submit an issue](https://github.com/lewmilburn/Vault/issues)!
