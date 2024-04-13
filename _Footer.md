@@ -1,4 +1,1 @@
-
-***
-
-[Main menu](https://github.com/lewmilburn/Vault/wiki)
+[Main menu](https://github.com/lewmilburn/Vault/wiki) - [User guide](https://github.com/lewmilburn/Vault/wiki/Vault-User-Guide) - [Security](https://github.com/lewmilburn/Vault/wiki/Security)
