@@ -1,7 +1,7 @@
 # Server
 When Apache is configured correctly this file is not accessible from the web.
 ## [user].vault
-The .vault filetype contains your encrypted password vault if filesystem storage is used. Vault files are completely encrypted.
+The .vault filetype contains your encrypted password vault if filesystem storage is used. Vault files contain a JSON structure that is completely encrypted.
 
 Example: `P��im�[SEP]�_,��G2~���6��`
 
