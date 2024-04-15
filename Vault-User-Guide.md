@@ -13,5 +13,10 @@ If Vault is an application you've downloaded, this is what you need!
 
 [Read the Vault Client User Guide](https://github.com/lewmilburn/Vault/wiki/Client-User-Guide)
 
+## Administrator Guide
+If you're a network administrator we have specific guides for you here too, you'll already need to know how to use Vault.
+
+[Read the Administrator Guide](https://github.com/lewmilburn/Vault/wiki/Administrator-Guide)
+
 ## Can't find what you need?
 If you have any problems that can't be solved here, [please open an issue](https://github.com/lewmilburn/Vault/issues) and someone will help you.
