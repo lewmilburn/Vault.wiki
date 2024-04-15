@@ -1,8 +1,11 @@
 Welcome to the Vault wiki!
 
-# Developer Guide
+***
 
-# User Guide
+* [**User Guide (start here!)**](https://github.com/lewmilburn/Vault/wiki/Vault-User-Guide)
 
-# Administrator Guide
+***
+
+* [Vault-Files](https://github.com/lewmilburn/Vault/wiki/Vault-Files)
 * [Security](https://github.com/lewmilburn/Vault/wiki/Security)
+* [Settings](https://github.com/lewmilburn/Vault/wiki/Settings)
