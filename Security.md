@@ -1,7 +1,8 @@
 # Vault Server
 ## HTTP vs HTTPS
-Vault Web requires a HTTPS connection whilst in production environment. This is not enforced in developer environment.
-Using HTTP is dangerous, as it exposes your data to anyone who might be watching.
+Vault Web requires a HTTPS connection whilst in production environment.
+This is not enforced in developer environment.
+Using HTTP is dangerous, as Vault is **not** end-to-end encrypted without HTTPS, therefore it exposes your data to anyone who might be watching.
 Vault should always run in production environment unless you absolutely need to run it in developer mode.
 
 ## JavaScript Console
@@ -18,7 +19,9 @@ No! Don't ever use any code you've found online that's not come from the officia
 ## Responsibility of Security
 Per the Vault [License](https://github.com/lewmilburn/Vault/blob/main/LICENSE), you are responsible for _all_ security on your Vault installation and the physical server it is located on. Whilst we have checked and tested Vault for security issues, we cannot guarantee this.
 
-Per the Vault [License](https://github.com/lewmilburn/Vault/blob/main/LICENSE), we (the contributors, authors, and owners of Vault) cannot  be held responsible for damaged. Please see [our disclaimer for more information](https://github.com/lewmilburn/Vault/blob/main/DISCLAIMER.md).
+Per the Vault [License](https://github.com/lewmilburn/Vault/blob/main/LICENSE), we (the contributors, authors, and owners of Vault) cannot  be held responsible for damaged.
+
+Please see [our disclaimer for more information](https://github.com/lewmilburn/Vault/blob/main/DISCLAIMER.md).
 
 ## Securing your Installation
 You should only use this software if you have knowledge of computer security and can assure the security of the server it is being hosted on. You will be responsible for any security breaches that occur as a result of this software or the server it is being hosted on.
