@@ -1,5 +1,11 @@
 # Setup
 > ⚠️ Your administrator account is the superuser of Vault. It must have a secure password and you shouldn't use it as your personal account if you are running a publicly accessible instance of Vault.
+1. Upload the Vault Server to your web server ensuring the .htaccess file is also uploaded.
+2. Enter a username and password, ensuring the password is at least 8 characters with at least one uppercase, one lowercase, one number, and one special character.
+3. Scan the QR code with the Google Authenticator app on your phone.
+4. Check the settings are correct BEFORE entering your two-factor code as it may expire.
+5. Enter your two-factor authentication code.
+6. Click the button at the very bottom of the page.
 
 # Change Server Settings
 1. Log in to your administrator account.
