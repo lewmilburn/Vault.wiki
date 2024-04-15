@@ -1,4 +1,4 @@
-# Sync server
+# Server
 When Apache is configured correctly this file is not accessible from the web.
 ## [user].vault
 The .vault filetype contains your encrypted password vault if filesystem storage is used. Vault files are completely encrypted.
@@ -36,3 +36,6 @@ Example: `{
         "CACHE_ENCRYPTION_METHOD": "AES-256-GCM"
     }
 }`
+
+## vault.json
+This file is used to check if Vault has been setup yet.
