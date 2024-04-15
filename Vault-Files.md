@@ -3,12 +3,12 @@ When Apache is configured correctly this file is not accessible from the web.
 ## [user].vault
 The .vault filetype contains your encrypted password vault if filesystem storage is used. Vault files are completely encrypted.
 
-Example: `���.d��ފ3���,��.s�`
+Example: `P��im�[SEP]�_,��G2~���6��`
 
 ## users.json
 This file contains user information. Passwords are hashed.
 
-Example: `[{"user":"USER-ID","pass":"HASHED-PASSWORD"}]`
+Example: `[{"user":"44ce9c5f","pass":"$2y$10$qvcG.ppApAlxkEVY3Hv2xuuK9F1rgMfbtUGNgHiC\/GHiH3aYtAro2","role":"1","secret":"G78EH4G78QAGH4A3","last_change":"2024-04-14 18:21"}]`
 
 ## run.json
 This file is used to check if Vault has been setup yet.
