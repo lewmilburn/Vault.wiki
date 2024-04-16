@@ -1,4 +1,8 @@
 # Client
+The Vault Client is designed to automatically attempt to recover from any problems that it may encounter by attempting a different course of action. For example if it tries to read a file that doesn't exist, it will create it first then return null which will be handled by whatever function called it. If Vault is unable to recover from an issue for any reason, or an unexpected error happens, you'll see a popup message with an error code in it (it looks like this: `Vault Error (12)`), below is a list of all the error codes and what you can do to fix it.
+
+Typically, restarting Vault will resolve the issue - if that doesn't work, check below for other fixes.
+
 | Error Number | Description | How to fix |
 | --- | --- | --- |
 | 0 | Vault encountered an error whilst reading the cache file, you should get some more information in the popup message. | Restarting Vault should fix this issue. Please check that Vault has permissions to access this area of your filesystem. |
