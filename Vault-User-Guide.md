@@ -18,5 +18,8 @@ If you're a network administrator we have specific guides for you here too, you'
 
 [Read the Administrator Guide](https://github.com/lewmilburn/Vault/wiki/Administrator-Guide)
 
+## I've encountered an error
+[We have a complete list of errors, and what to do to solve them here.](https://github.com/lewmilburn/Vault/wiki/Vault-Errors)
+
 ## Can't find what you need?
 If you have any problems that can't be solved here, [please open an issue](https://github.com/lewmilburn/Vault/issues) and someone will help you.
