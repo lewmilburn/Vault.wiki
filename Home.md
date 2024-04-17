@@ -10,6 +10,7 @@ Welcome to the Vault wiki!
 * [Vault Client](https://github.com/lewmilburn/Vault/wiki/Client-User-Guide)
 * [Administrator Guide](https://github.com/lewmilburn/Vault/wiki/Administrator-Guide)
 ## Vault Functions
+* [Errors](https://github.com/lewmilburn/Vault/wiki/Vault-Errors)
 * [Files](https://github.com/lewmilburn/Vault/wiki/Vault-Files)
 * [Security](https://github.com/lewmilburn/Vault/wiki/Security)
 * [Settings](https://github.com/lewmilburn/Vault/wiki/Settings)
