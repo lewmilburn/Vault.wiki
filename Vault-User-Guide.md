@@ -1,4 +1,5 @@
-![Vault Logo](lewismilburn.com/assets/images/software/vault.webp)
+![Vault Logo](https://lewismilburn.com/assets/images/software/vault.webp)
+
 Thank you for choosing to use the Vault software, we're glad to have you here!
 We have a number of guides that can help get your started using our software.
 
