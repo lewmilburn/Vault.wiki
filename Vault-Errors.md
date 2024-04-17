@@ -5,7 +5,8 @@ Typically, restarting Vault will resolve the issue - if that doesn't work, check
 
 | Error Number | Description | How to fix |
 | --- | --- | --- |
-| 0 (a and b) | Vault encountered an error whilst reading the cache file, you should get some more information in the popup message. | Restarting Vault should fix this issue. Please check that Vault has permissions to access this area of your filesystem. |
+| 0a | Vault encountered an error whilst reading the cache file, you should get some more information in the popup message. | Restarting Vault should fix this issue. Please check that Vault has permissions to access this area of your filesystem. |
+| 0b | Vault encountered an error whilst reading the cache file, you should get some more information in the popup message. | Restarting Vault should fix this issue. If this doesn't work, go to Vault's data folder (Windows: %appdata%/vault) and and delete your [user].cache file, then restart Vault. |
 | 1 | Vault encountered an error whilst reading the cache file, you should get some more information in the popup message. | Restarting Vault should fix this issue. Please check that Vault has permissions to access this area of your filesystem. |
 | 2 | Vault was unable to create your cache file. | Please check the folder listed in the popup exists and is writeable. |
 | 3 | Vault encountered an error whilst trying to delete a file. | Delete the file yourself (it should be in the popup), then restart Vault. |
