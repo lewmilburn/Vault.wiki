@@ -1,3 +1,17 @@
+# Using Vault securely.
+You should only manage a Vault installation if you have a knowledge of computer security. This is because Vault is only as secure as the computer it's on. You must ensure that your operating system is updated regularly, and I'd recommend limiting who can access the website on the server configuration. If you're using Vault as an in-house system and don't require remote access, you should block whichever port Vault is running on via your router or firewall.
+
+Whilst Vault is designed and rigorously tested with common attacks in mind, as with any software, I can't guarantee this.
+
+You should have a monitoring system in place to monitor and check for any malicious activity on the server, as Vault is unable to do this and will not detect nor stop any malicious activity.
+
+You should:
+* Ensure your system is up-to-date
+* Use a strong password for the administrator account
+* Do not add any untrusted code in the system's source code or JavaScript console.
+* Use a trusted host with security credentials.
+* Block whatever port Vault is running on from outside access if you're only using it in-house and don't require remote access.
+
 # Is my data secure?
 Your passwords and Vault data is encrypted with Authenticated Encryption with Associated Data (AEAD) encryption, this uses AES encryption (the U.S. military also uses this!) so your data is safe when held in Vault. With that being said, your master password is your encryption key. If your master password is known to someone else, they can access _everything_ in your Vault.
 
@@ -29,14 +43,3 @@ Per the Vault [License](https://github.com/lewmilburn/Vault/blob/main/LICENSE), 
 Per the Vault [License](https://github.com/lewmilburn/Vault/blob/main/LICENSE), we (the contributors, authors, and owners of Vault) cannot  be held responsible for damaged.
 
 Please see [our disclaimer for more information](https://github.com/lewmilburn/Vault/blob/main/DISCLAIMER.md).
-
-## Securing your Installation
-You should only use this software if you have knowledge of computer security and can assure the security of the server it is being hosted on. You will be responsible for any security breaches that occur as a result of this software or the server it is being hosted on.
-
-You should have a monitoring system in place to monitor and check for any malicious activity on the server, as Vault is unable to do this and will not detect nor stop any malicious activity.
-
-You should:
-* Ensure your system is up-to-date
-* Use a strong password for the administrator account
-* Do not add any untrusted code in the system's source code or JavaScript console.
-* Use a trusted host with security credentials.
