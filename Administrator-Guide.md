@@ -1,3 +1,5 @@
+**This guide is a guide for the Vault Server. The Vault Client does not have any administrative functions and is managed by the user whose computer it is installed on.**
+
 # Setup
 > ⚠️ Your administrator account is the superuser of Vault. It must have a secure password and you shouldn't use it as your personal account if you are running a publicly accessible instance of Vault.
 1. Upload the Vault Server to your web server ensuring the .htaccess file is also uploaded.
