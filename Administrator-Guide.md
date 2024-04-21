@@ -1,23 +1,6 @@
 **This guide is a guide for the Vault Server. The Vault Client does not have any administrative functions and is managed by the user whose computer it is installed on.**
 
 # Setup
-## Minimum System Requirements
-| Software | Version  |
-|----------|----------|
-| Apache Web Server | >= 1.3.9 |
-| PHP | >= 8     |
-| Sodium (PHP Extension) | >= 1.0.10 |
-| mysqli (PHP Extension) | PHP Bundled Version |
-| json (PHP Extension) | PHP Bundled Version |
-
-## Recommended System Requirements
-| Software | Version  |
-|----------|----------|
-| LiteSpeed Web Server | >= 5.4.12 |
-| PHP | >= 8.3   |
-| Sodium (PHP Extension) | PHP Bundled Version |
-| mysqli (PHP Extension) | PHP Bundled Version |
-| json (PHP Extension) | PHP Bundled Version |
 
 ## How to setup Vault Server
 > ⚠️ Your administrator account is the superuser of Vault. It must have a secure password and you shouldn't use it as your personal account if you are running a publicly accessible instance of Vault.
