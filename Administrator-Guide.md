@@ -1,8 +1,27 @@
 **This guide is a guide for the Vault Server. The Vault Client does not have any administrative functions and is managed by the user whose computer it is installed on.**
 
 # Setup
+## Minimum System Requirements
+| Software | Version  |
+|----------|----------|
+| Apache Web Server | >= 1.3.9 |
+| PHP | >= 8     |
+| Sodium (PHP Extension) | >= 1.0.10 |
+| mysqli (PHP Extension) | PHP Bundled Version |
+| json (PHP Extension) | PHP Bundled Version |
+
+## Recommended System Requirements
+| Software | Version  |
+|----------|----------|
+| LiteSpeed Web Server | >= 5.4.12 |
+| PHP | >= 8.3   |
+| Sodium (PHP Extension) | PHP Bundled Version |
+| mysqli (PHP Extension) | PHP Bundled Version |
+| json (PHP Extension) | PHP Bundled Version |
+
+## How to setup Vault Server
 > ⚠️ Your administrator account is the superuser of Vault. It must have a secure password and you shouldn't use it as your personal account if you are running a publicly accessible instance of Vault.
-1. Upload the Vault Server to your web server ensuring the .htaccess file is also uploaded.
+1. Upload the Vault Server to your web server ensuring the .htaccess file is also uploaded. (This is everything in the /Web folder of this repository)
 2. Enter a username and password, ensuring the password is at least 8 characters with at least one uppercase, one lowercase, one number, and one special character.
 3. Scan the QR code with the Google Authenticator app on your phone.
 4. Check the settings are correct BEFORE entering your two-factor code as it may expire.
