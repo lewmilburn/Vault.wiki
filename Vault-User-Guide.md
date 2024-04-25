@@ -47,3 +47,7 @@ If you have any problems that can't be solved here, [please open an issue](https
 | Windows (ARM Processor) | Windows 11 | Windows 11 |
 | macOS | >= Catalina (10.15) | >= Monterey (12.0.0) |
 | Linux | See [Chrome Requirements](https://support.google.com/chrome/answer/95346?hl=en#zippy=%2Cwindows%2Cmac%2Clinux) |
+
+## License
+* The Vault source code is licensed under Apache 2.0
+* Documentation, writings, this wiki, and any other Vault-related assets or documents are licensed under Creative Commons Attribution-Share Alike 4.0 (CC BY-SA 4.0)
